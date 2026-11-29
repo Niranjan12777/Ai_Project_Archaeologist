@@ -16,6 +16,8 @@ export const env = {
   databaseUrl: required("DATABASE_URL"),
   redisHost: process.env.REDIS_HOST ?? "localhost",
   redisPort: Number(process.env.REDIS_PORT ?? 6379),
+  redisPassword: process.env.REDIS_PASSWORD ?? "",
+  redisTls: process.env.REDIS_TLS === "true",
   jwtAccessSecret: required("JWT_ACCESS_SECRET"),
   jwtRefreshSecret: required("JWT_REFRESH_SECRET"),
   jwtAccessExpiresIn: process.env.JWT_ACCESS_EXPIRES_IN ?? "15m",

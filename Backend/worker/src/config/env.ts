@@ -15,6 +15,8 @@ export const env = {
   databaseUrl: required("DATABASE_URL"),
   redisHost: process.env.REDIS_HOST ?? "localhost",
   redisPort: Number(process.env.REDIS_PORT ?? 6379),
+  redisPassword: process.env.REDIS_PASSWORD ?? "",
+  redisTls: process.env.REDIS_TLS === "true",
   workerConcurrency: Number(process.env.WORKER_CONCURRENCY ?? 2),
   repositoryWorkdir: process.env.REPOSITORY_WORKDIR ?? "./repositories",
   openaiApiKey: process.env.OPENAI_API_KEY ?? "",

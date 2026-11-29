@@ -4,5 +4,7 @@ import { env } from "./env.js";
 export const redisConnection = new Redis({
   host: env.redisHost,
   port: env.redisPort,
-  maxRetriesPerRequest: null
+  password: env.redisPassword || undefined,
+  tls: env.redisTls ? {} : undefined,
+  maxRetriesPerRequest: null,
 });
